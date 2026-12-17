@@ -1,0 +1,1097 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b1120">
+<title>Allium | CSE Student, Developer & Media Entrepreneur</title>
+<meta name="description" content="Allium's portfolio: CSE student at BAUST, aspiring software developer, creative designer, video editor, and founder of The Times of Bangladesh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--bg:#0b1120;
+--card:#111c30;
+--card2:#16243a;
+--blue:#38bdf8;
+--cyan:#22d3ee;
+--white:#f1f5f9;
+--muted:#94a3b8;
+--border:rgba(148,163,184,.15)
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth
+}
+
+body{
+font-family:Inter,sans-serif;
+background:var(--bg);
+color:var(--white);
+line-height:1.7
+}
+
+a{text-decoration:none;color:inherit}
+
+.container{
+width:90%;
+max-width:1150px;
+margin:auto
+}
+
+section{
+padding:85px 0;
+scroll-margin-top:75px
+}
+
+.section-title{
+text-align:center;
+margin-bottom:45px
+}
+
+.section-title h2{
+font-size:clamp(27px,4vw,35px);
+margin-bottom:8px
+}
+
+.section-title h2 span,
+.logo,
+.hero h1 span{
+color:var(--blue)
+}
+
+.section-title p,
+.muted{
+color:var(--muted)
+}
+
+nav{
+position:sticky;
+top:0;
+z-index:1000;
+background:rgba(11,17,32,.96);
+backdrop-filter:blur(15px);
+border-bottom:1px solid var(--border)
+}
+
+.nav-content{
+min-height:72px;
+display:flex;
+align-items:center;
+justify-content:space-between
+}
+
+.logo{
+font-size:26px;
+font-weight:800;
+letter-spacing:1px
+}
+
+.nav-links{
+display:flex;
+align-items:center;
+gap:20px;
+list-style:none
+}
+
+.nav-links a{
+color:var(--muted);
+font-size:13px;
+transition:.25s
+}
+
+.nav-links a:hover{color:var(--blue)}
+
+.menu-btn{
+display:none;
+border:0;
+background:none;
+color:white;
+font-size:28px;
+cursor:pointer
+}
+
+.hero{
+min-height:620px;
+display:flex;
+align-items:center;
+background:radial-gradient(circle at 80% 30%,#123b5b55,transparent 35%),var(--bg);
+padding:70px 0
+}
+
+.hero-content{
+display:grid;
+grid-template-columns:1.4fr 1fr;
+align-items:center;
+gap:45px
+}
+
+.hero-tag{
+color:var(--cyan);
+font-size:13px;
+font-weight:700;
+letter-spacing:2px
+}
+
+.hero h1{
+font-size:clamp(40px,6vw,64px);
+line-height:1.15;
+margin:18px 0
+}
+
+.hero h3{
+font-size:19px;
+color:var(--muted);
+font-weight:500
+}
+
+.hero p{
+color:var(--muted);
+margin:18px 0 28px;
+max-width:650px
+}
+
+.buttons{
+display:flex;
+gap:13px;
+flex-wrap:wrap
+}
+
+.btn{
+padding:11px 22px;
+border-radius:7px;
+font-weight:700;
+display:inline-block;
+transition:.25s
+}
+
+.btn-primary{
+background:var(--blue);
+color:#07111f
+}
+
+.btn-primary:hover{
+background:var(--cyan);
+transform:translateY(-2px)
+}
+
+.btn-outline{
+border:1px solid var(--blue);
+color:var(--blue)
+}
+
+.btn-outline:hover{
+background:var(--blue);
+color:#07111f
+}
+
+.profile{
+display:flex;
+justify-content:center
+}
+
+.profile img{
+width:275px;
+height:275px;
+object-fit:cover;
+object-position:center 12%;
+border-radius:50%;
+border:5px solid var(--blue);
+box-shadow:0 0 45px #38bdf855;
+background:var(--card)
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+margin-top:30px;
+max-width:600px
+}
+
+.stat{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:10px;
+padding:14px;
+text-align:center
+}
+
+.stat strong{
+display:block;
+color:var(--cyan);
+font-size:19px
+}
+
+.stat span{
+color:var(--muted);
+font-size:12px
+}
+
+.grid-2{
+display:grid;
+grid-template-columns:1.2fr 1fr;
+gap:25px
+}
+
+.panel,.card{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:13px;
+padding:27px
+}
+
+.panel h3,.card h3{
+color:var(--blue);
+margin-bottom:13px
+}
+
+.panel p{
+color:var(--muted);
+margin-bottom:12px
+}
+
+.info-item{
+padding:10px 0;
+border-bottom:1px solid var(--border);
+color:var(--muted)
+}
+
+.info-item strong{color:var(--white)}
+
+.cards-3{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:18px
+}
+
+.cards-2{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px
+}
+
+.card{transition:.25s}
+
+.card:hover{
+transform:translateY(-5px);
+border-color:var(--blue)
+}
+
+.card p{
+color:var(--muted);
+font-size:14px
+}
+
+.card-icon{
+font-size:30px;
+margin-bottom:10px
+}
+
+.tags{margin-top:14px}
+
+.tag{
+display:inline-block;
+background:var(--card2);
+padding:4px 10px;
+border-radius:20px;
+color:var(--cyan);
+font-size:11px;
+margin:3px 3px 0 0
+}
+
+.timeline{
+max-width:850px;
+margin:auto;
+display:grid;
+gap:16px
+}
+
+.timeline-item{
+background:var(--card);
+padding:24px 27px;
+border-left:4px solid var(--blue);
+border-radius:10px
+}
+
+.timeline-item h3{
+color:var(--blue);
+font-size:18px
+}
+
+.timeline-item p{
+color:var(--muted);
+font-size:14px
+}
+
+.skill-group h3{
+color:var(--blue);
+margin-bottom:10px
+}
+
+.skill-list{
+display:flex;
+flex-wrap:wrap;
+gap:8px
+}
+
+.skill{
+background:var(--card2);
+border:1px solid var(--border);
+padding:7px 11px;
+border-radius:7px;
+font-size:13px;
+color:var(--white)
+}
+
+.note{
+font-size:12px;
+color:var(--muted);
+margin-top:15px
+}
+
+.contact-box{
+max-width:760px;
+margin:auto;
+text-align:center;
+background:var(--card);
+padding:38px 25px;
+border-radius:15px;
+border:1px solid var(--border)
+}
+
+.contact-box p{
+color:var(--muted);
+margin:12px 0 22px
+}
+
+.email-link{
+color:var(--cyan);
+font-weight:700;
+overflow-wrap:anywhere
+}
+
+.social-links{
+margin:20px 0 0;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap
+}
+
+.social-links a{color:var(--blue)}
+
+footer{
+padding:25px 0;
+text-align:center;
+background:#080e19;
+color:var(--muted);
+border-top:1px solid var(--border);
+font-size:13px
+}
+
+/* MEDIA LOGO */
+.project-logo{
+display:block;
+width:100%;
+max-width:520px;
+height:auto;
+object-fit:contain;
+margin:0 auto 18px;
+padding:14px;
+border-radius:14px;
+background:var(--bg);
+box-shadow:0 8px 24px rgba(56,189,248,.10)
+}
+
+/* RESPONSIVE DESIGN */
+@media(max-width:850px){
+.nav-links{gap:12px}
+.nav-links a{font-size:12px}
+.cards-3{grid-template-columns:repeat(2,1fr)}
+}
+
+@media(max-width:700px){
+.menu-btn{display:block}
+
+.nav-links{
+display:none;
+position:absolute;
+top:72px;
+left:0;
+width:100%;
+padding:22px;
+background:#111c30;
+flex-direction:column;
+gap:17px
+}
+
+.nav-links.active{display:flex}
+
+.hero{text-align:center}
+
+.hero-content{
+grid-template-columns:1fr;
+gap:30px
+}
+
+.profile{grid-row:1}
+
+.profile img{
+width:210px;
+height:210px;
+object-position:center 12%
+}
+
+.buttons{justify-content:center}
+
+.stats{
+margin-left:auto;
+margin-right:auto
+}
+
+.grid-2,.cards-2,.cards-3{
+grid-template-columns:1fr
+}
+
+section{padding:62px 0}
+}
+
+@media(max-width:380px){
+.stats{grid-template-columns:1fr}
+.container{width:92%}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+
+<nav>
+<div class="container nav-content">
+
+<a href="#home" class="logo">ALLIUM</a>
+
+<button class="menu-btn"
+onclick="toggleMenu()"
+aria-label="Toggle navigation"
+aria-expanded="false">☰</button>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="#home" onclick="closeMenu()">Home</a></li>
+<li><a href="#about" onclick="closeMenu()">About</a></li>
+<li><a href="#education" onclick="closeMenu()">Education</a></li>
+<li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+<li><a href="#experience" onclick="closeMenu()">Activities</a></li>
+<li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+<li><a href="#certificates" onclick="closeMenu()">Certificates</a></li>
+<li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+</ul>
+
+</div>
+</nav>
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero" id="home">
+<div class="container hero-content">
+
+<div>
+
+<div class="hero-tag">
+WELCOME TO MY PERSONAL PORTFOLIO
+</div>
+
+<h1>Hello, I'm <span>Allium</span></h1>
+
+<h3>CSE Student · Aspiring Developer · Creative Media Entrepreneur</h3>
+
+<p>
+I am a Computer Science and Engineering student interested in technology,
+programming, artificial intelligence, cybersecurity and software development.
+Alongside my academic journey, I work on digital media, visual content and
+technology-focused project ideas.
+</p>
+
+<div class="buttons">
+<a href="#projects" class="btn btn-primary">Explore My Work</a>
+<a href="#contact" class="btn btn-outline">Contact Me</a>
+</div>
+
+<div class="stats">
+<div class="stat">
+<strong>CSE</strong>
+<span>Undergraduate Student</span>
+</div>
+
+<div class="stat">
+<strong>Founder</strong>
+<span>Digital News Media</span>
+</div>
+
+<div class="stat">
+<strong>Tech + Media</strong>
+<span>Areas of Interest</span>
+</div>
+</div>
+
+</div>
+
+<div class="profile">
+<img src="portfolio-profile.WEBP" alt="Allium profile photo">
+</div>
+
+</div>
+</section>
+
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section id="about">
+<div class="container">
+
+<div class="section-title">
+<h2>About <span>Me</span></h2>
+<p>A little about my academic, technical and creative journey</p>
+</div>
+
+<div class="grid-2">
+
+<div class="panel">
+<h3>Who Am I?</h3>
+
+<p>
+Hello! I am Allium, an undergraduate Computer Science and Engineering
+student at Bangladesh Army University of Science and Technology (BAUST).
+</p>
+
+<p>
+I enjoy learning programming and exploring Artificial Intelligence,
+Cybersecurity, Software Engineering and modern web technologies.
+I also have an interest in graphic design, video editing, journalism
+and digital communication.
+</p>
+
+<p>
+My goal is to keep improving my skills, gain practical experience,
+build useful technology solutions and contribute through responsible
+media and community initiatives.
+</p>
+</div>
+
+<div class="panel">
+<h3>Quick Information</h3>
+
+<div class="info-item"><strong>Portfolio Name:</strong> Allium</div>
+<div class="info-item"><strong>Department:</strong> Computer Science & Engineering</div>
+<div class="info-item"><strong>University:</strong> Bangladesh Army University of Science and Technology (BAUST)</div>
+<div class="info-item"><strong>Professional Role:</strong> Founder & CEO, The Times of Bangladesh</div>
+<div class="info-item"><strong>Interests:</strong> AI, Cybersecurity, Software Development, Media</div>
+<div class="info-item"><strong>Email:</strong> allium.cse@gmail.com</div>
+
+</div>
+</div>
+</div>
+</section>
+
+
+<!-- ================= EDUCATION SECTION ================= -->
+
+<section id="education">
+<div class="container">
+
+<div class="section-title">
+<h2>My <span>Education</span></h2>
+<p>Academic background</p>
+</div>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Bachelor of Science in Computer Science & Engineering</h3>
+<strong>Bangladesh Army University of Science and Technology (BAUST)</strong>
+<p>Undergraduate student · Department of CSE</p>
+</div>
+
+<div class="timeline-item">
+<h3>Higher Secondary Certificate (HSC) — 2025</h3>
+<p>Rangpur Government College, Rangpur</p>
+</div>
+
+<div class="timeline-item">
+<h3>Secondary School Certificate (SSC) — 2023</h3>
+<p>Alhera Educare Home High School</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ================= SKILLS SECTION ================= -->
+
+<section id="skills">
+<div class="container">
+
+<div class="section-title">
+<h2>Skills & <span>Expertise</span></h2>
+<p>Creative, technical, media and professional capabilities</p>
+</div>
+
+<div class="cards-2">
+
+<div class="card skill-group">
+<h3>Graphic & Visual Design</h3>
+<div class="skill-list">
+<span class="skill">Adobe Illustrator</span>
+<span class="skill">Vector Illustration</span>
+<span class="skill">Logo & Brand Identity</span>
+<span class="skill">Banner & Poster Design</span>
+<span class="skill">Visual Communication</span>
+</div>
+</div>
+
+<div class="card skill-group">
+<h3>Video Production</h3>
+<div class="skill-list">
+<span class="skill">Video Editing & Motion Assembly</span>
+<span class="skill">News Content Presentation</span>
+<span class="skill">Audio-Visual Production</span>
+<span class="skill">Digital Media Editing</span>
+</div>
+</div>
+
+<div class="card skill-group">
+<h3>Computing & Tech</h3>
+<div class="skill-list">
+<span class="skill">Basic Programming Concepts (C/C++)</span>
+<span class="skill">Computer Applications</span>
+<span class="skill">MS Office Suite (Word, Excel, PowerPoint)</span>
+</div>
+</div>
+
+<div class="card skill-group">
+<h3>Digital Media & Web</h3>
+<div class="skill-list">
+<span class="skill">Digital Content Strategy</span>
+<span class="skill">Media Operations Management</span>
+<span class="skill">Editorial Planning</span>
+<span class="skill">News Publishing & Management</span>
+</div>
+</div>
+
+<div class="card skill-group">
+<h3>Leadership & Management</h3>
+<div class="skill-list">
+<span class="skill">Executive Management</span>
+<span class="skill">Team Leadership & Collaboration</span>
+<span class="skill">Problem Solving</span>
+<span class="skill">Creative Thinking</span>
+<span class="skill">Time Management</span>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ================= LEADERSHIP SECTION ================= -->
+
+<section id="experience">
+<div class="container">
+
+<div class="section-title">
+<h2>Leadership, Activities & <span>Initiatives</span></h2>
+<p>Work beyond the classroom</p>
+</div>
+
+<div class="cards-2">
+
+<!-- LEADERSHIP ITEM 1 -->
+<div class="card">
+
+<img class="project-logo"
+src="portfolio-media-logo.WEBP"
+alt="The Times of Bangladesh media logo">
+
+<h3>Founder & CEO — The Times of Bangladesh</h3>
+
+<p>
+Leading the development of an independent digital news media initiative.
+Work areas include media branding, content planning, reporter recruitment,
+editorial workflow and digital publishing.
+</p>
+
+<div class="tags">
+<span class="tag">Media Entrepreneurship</span>
+<span class="tag">Editorial Planning</span>
+<span class="tag">Digital Journalism</span>
+</div>
+
+<p style="margin-top:14px">
+<a class="email-link"
+href="https://thetimesofbangladesh.com"
+target="_blank"
+rel="noopener noreferrer">
+Visit the website ↗
+</a>
+</p>
+
+</div>
+
+
+<!-- LEADERSHIP ITEM 2 -->
+<div class="card">
+
+<div class="card-icon">✍️</div>
+
+<h3>News & Editorial Activities</h3>
+
+<p>
+Involved in preparing news reports and social media content,
+and developing editorial guidelines such as news submission standards,
+code of conduct and editorial approval processes.
+</p>
+
+<div class="tags">
+<span class="tag">News Writing</span>
+<span class="tag">Content Editing</span>
+<span class="tag">Editorial Standards</span>
+</div>
+
+</div>
+
+
+<!-- LEADERSHIP ITEM 3 -->
+<div class="card">
+
+<div class="card-icon">👥</div>
+
+<h3>CSE & Engineering Community Initiative</h3>
+
+<p>
+Planning a student-friendly community concept for CSE, EEE, Civil
+and other engineering students to share projects, learning resources,
+opportunities and discussions.
+</p>
+
+<div class="tags">
+<span class="tag">Community Building</span>
+<span class="tag">Student Networking</span>
+</div>
+
+</div>
+
+
+<!-- LEADERSHIP ITEM 4 -->
+<div class="card">
+
+<div class="card-icon">🎨</div>
+
+<h3>Creative Media Production</h3>
+
+<p>
+Creating and planning digital graphics, social media designs,
+photo frames, video content and visual materials for media
+and community activities.
+</p>
+
+<div class="tags">
+<span class="tag">Graphic Design</span>
+<span class="tag">Video Editing</span>
+<span class="tag">Visual Content</span>
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ================= PROJECTS SECTION ================= -->
+
+<section id="projects">
+<div class="container">
+
+<div class="section-title">
+<h2>Projects & <span>Ideas</span></h2>
+<p>Academic work, personal concepts and planned development</p>
+</div>
+
+<div class="cards-2">
+
+
+<!-- PROJECT 1 -->
+<div class="card">
+
+<img class="project-logo"
+src="portfolio-media-logo.WEBP"
+alt="The Times of Bangladesh media logo">
+
+<h3>Founder & CEO — The Times of Bangladesh</h3>
+
+<p>
+An independent digital media initiative focused on news,
+current affairs and public-interest reporting.
+</p>
+
+<div class="tags">
+<span class="tag">Digital Media</span>
+<span class="tag">Journalism</span>
+<span class="tag">Media Leadership</span>
+</div>
+
+</div>
+
+
+<!-- PROJECT 2 -->
+<div class="card">
+
+<div class="card-icon">🔥</div>
+
+<h3>Automatic Fire Alarm System</h3>
+
+<p>
+An academic electronics project based on a flame sensor
+and audible buzzer alarm to demonstrate a basic fire
+detection and alert system.
+</p>
+
+<div class="tags">
+<span class="tag">EEE Project</span>
+<span class="tag">Flame Sensor</span>
+<span class="tag">Buzzer</span>
+<span class="tag">Breadboard</span>
+</div>
+
+</div>
+
+
+<!-- PROJECT 3 -->
+<div class="card">
+
+<div class="card-icon">🎮</div>
+
+<h3>Carrom Master</h3>
+
+<p>
+A planned Android carrom game project using Android Studio,
+with a goal of developing a realistic 3D experience and a
+broader gaming platform while keeping development costs low.
+</p>
+
+<div class="tags">
+<span class="tag">Android</span>
+<span class="tag">Android Studio</span>
+<span class="tag">3D Game Concept</span>
+</div>
+
+</div>
+
+
+<!-- PROJECT 4 -->
+<div class="card">
+
+<div class="card-icon">📱</div>
+
+<h3>Life Saver Super App</h3>
+
+<p>
+A conceptual super-app idea combining student tools, reminders,
+personal finance tracking, emergency support and AI assistance
+in one application.
+</p>
+
+<div class="tags">
+<span class="tag">App Concept</span>
+<span class="tag">Android</span>
+<span class="tag">AI Assistance</span>
+</div>
+
+</div>
+
+
+<!-- PROJECT 5 -->
+<div class="card">
+
+<div class="card-icon">🌐</div>
+
+<h3>Personal Portfolio Website</h3>
+
+<p>
+A responsive personal portfolio website to present academic
+background, skills, projects, media activities and contact information.
+</p>
+
+<div class="tags">
+<span class="tag">HTML</span>
+<span class="tag">CSS</span>
+<span class="tag">JavaScript</span>
+</div>
+
+</div>
+
+
+<!-- NEW PROJECTS CAN BE ADDED HERE -->
+
+</div>
+
+<p class="note">
+Project status is described as academic work, concept or planned
+development where applicable; planned ideas are not presented
+as completed products.
+</p>
+
+</div>
+</section>
+
+
+<!-- ================= CERTIFICATES SECTION ================= -->
+
+<section id="certificates">
+<div class="container">
+
+<div class="section-title">
+<h2>Certificates & <span>Training</span></h2>
+<p>Media education, training and professional development</p>
+</div>
+
+<div class="cards-2">
+
+<!-- CERTIFICATE 1 -->
+<div class="panel">
+
+<h3>Media Olympiad 2024</h3>
+
+<p class="muted">
+Certificate — Media Olympiad 2024.
+</p>
+
+<div class="tags">
+<span class="tag">Media</span>
+<span class="tag">Olympiad</span>
+</div>
+
+</div>
+
+
+<!-- TRAINING 1 -->
+<div class="panel">
+
+<h3>Media Training & Workshops</h3>
+
+<p class="muted">
+<strong>Center for Advanced Media Education (CAME)</strong>
+</p>
+
+<p>
+Participated in media training sessions and multiple workshops
+to develop knowledge and practical understanding of media
+and journalism.
+</p>
+
+<div class="tags">
+<span class="tag">Media Training</span>
+<span class="tag">Workshops</span>
+<span class="tag">Journalism</span>
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section id="contact">
+<div class="container">
+
+<div class="section-title">
+<h2>Contact <span>Me</span></h2>
+<p>Let's connect and collaborate</p>
+</div>
+
+<div class="contact-box">
+
+<h2>Get In Touch</h2>
+
+<p>
+Have a project idea, collaboration opportunity or want to connect?
+Feel free to reach out.
+</p>
+
+<a class="email-link"
+href="mailto:allium.cse@gmail.com">
+allium.cse@gmail.com
+</a>
+
+<br><br>
+
+<a class="btn btn-primary"
+href="mailto:allium.cse@gmail.com">
+Send Me an Email
+</a>
+
+<div class="social-links">
+<a href="https://github.com/cseallium"
+target="_blank"
+rel="noopener noreferrer">
+GitHub
+</a>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+<div class="container">
+
+<p>© <span id="year"></span> Allium. All Rights Reserved.</p>
+<p>Designed & Developed by Allium ❤️</p>
+
+</div>
+</footer>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+function toggleMenu(){
+const nav=document.getElementById("navLinks");
+nav.classList.toggle("active");
+
+document.querySelector(".menu-btn")
+.setAttribute("aria-expanded",nav.classList.contains("active"));
+}
+
+function closeMenu(){
+document.getElementById("navLinks").classList.remove("active");
+
+document.querySelector(".menu-btn")
+.setAttribute("aria-expanded","false");
+}
+
+document.getElementById("year").textContent=
+new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
