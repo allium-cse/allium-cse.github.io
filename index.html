@@ -515,6 +515,65 @@ section{padding:62px 0}
 .stats{grid-template-columns:1fr}
 .container{width:92%}
 }
+/* আপনার আগের সব CSS এখানে যেমন আছে তেমনই থাকবে */
+@media(max-width:380px){
+.stats{grid-template-columns:1fr}
+.container{width:92%}
+}
+
+/* ঠিক এখানে নতুন CSS-টুকু পেস্ট করুন */
+.term-card{
+padding:0;
+overflow:hidden
+}
+.term-card[open]{
+border-color:var(--blue);
+grid-column:1 / -1
+}
+.term-summary{
+list-style:none;
+cursor:pointer;
+padding:22px 26px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+user-select:none
+}
+.term-summary::-webkit-details-marker{
+display:none
+}
+.term-title{
+color:var(--blue);
+font-size:19px;
+font-weight:700
+}
+.term-count{
+font-size:12px;
+color:var(--muted);
+background:var(--card2);
+border:1px solid var(--border);
+padding:4px 12px;
+border-radius:20px
+}
+.term-courses{
+padding:0 26px 24px
+}
+.course-pill{
+transition:.25s;
+cursor:pointer;
+line-height:1.45
+}
+.course-pill strong{
+color:var(--cyan)
+}
+.course-pill span{
+color:var(--muted);
+font-size:12px
+}
+.course-pill:hover{
+border-color:var(--blue);
+transform:translateY(-2px)
+}
 </style>
 </head>
 
@@ -699,110 +758,125 @@ media and community initiatives.
 
 <div class="section-title">
 <h2>Department of <span>CSE</span></h2>
-<p>Course folders for lectures, lab codes & study materials</p>
+<p>Click any term folder to view course details, lectures & lab codes</p>
 </div>
 
 <div class="cards-2">
 
 <!-- 1. L-1 T-I -->
-<div class="card skill-group">
-<h3>1. L-1 T-I</h3>
-<div class="skill-list">
+<details class="card term-card">
+<summary class="term-summary">
+<span class="term-title">📁 1. L-1 T-I</span>
+<span class="term-count">9 Courses ▾</span>
+</summary>
 
+<div class="skill-list term-courses">
 <a class="skill course-pill" href="L-1_T-I/CSE-1100/" target="_blank" rel="noopener noreferrer">
-<strong>CSE 1100</strong> — Introduction to Computer System Sessional <span>(1.50 Cr)</span>
+<strong>CSE 1100</strong> — Introduction to Computer System Sessional <span>(Sessional · 1.50 Cr)</span>
 </a>
-
 <a class="skill course-pill" href="L-1_T-I/CSE-1101/" target="_blank" rel="noopener noreferrer">
-<strong>CSE 1101</strong> — Structured Programming Language <span>(3.00 Cr)</span>
+<strong>CSE 1101</strong> — Structured Programming Language <span>(Theory · 3.00 Cr)</span>
 </a>
-
 <a class="skill course-pill" href="L-1_T-I/CSE-1102/" target="_blank" rel="noopener noreferrer">
-<strong>CSE 1102</strong> — Structured Programming Language Sessional <span>(1.50 Cr)</span>
+<strong>CSE 1102</strong> — Structured Programming Language Sessional <span>(Sessional · 1.50 Cr)</span>
 </a>
-
 <a class="skill course-pill" href="L-1_T-I/EEE-1163/" target="_blank" rel="noopener noreferrer">
-<strong>EEE 1163</strong> — Introduction to Electrical Engineering <span>(3.00 Cr)</span>
+<strong>EEE 1163</strong> — Introduction to Electrical Engineering <span>(Theory · 3.00 Cr)</span>
 </a>
-
 <a class="skill course-pill" href="L-1_T-I/EEE-1164/" target="_blank" rel="noopener noreferrer">
-<strong>EEE 1164</strong> — Introduction to Electrical Engineering Sessional <span>(1.50 Cr)</span>
+<strong>EEE 1164</strong> — Introduction to Electrical Engineering Sessional <span>(Sessional · 1.50 Cr)</span>
 </a>
-
 <a class="skill course-pill" href="L-1_T-I/ENG-1127/" target="_blank" rel="noopener noreferrer">
-<strong>ENG 1127</strong> — English <span>(3.00 Cr)</span>
+<strong>ENG 1127</strong> — English <span>(Theory · 3.00 Cr)</span>
 </a>
-
 <a class="skill course-pill" href="L-1_T-I/MATH-1141/" target="_blank" rel="noopener noreferrer">
-<strong>MATH 1141</strong> — Differential Calculus, Integral Calculus, and Coordinate Geometry <span>(3.00 Cr)</span>
+<strong>MATH 1141</strong> — Differential Calculus, Integral Calculus, and Coordinate Geometry <span>(Theory · 3.00 Cr)</span>
 </a>
-
 <a class="skill course-pill" href="L-1_T-I/PHY-1131/" target="_blank" rel="noopener noreferrer">
-<strong>PHY 1131</strong> — Physics <span>(3.00 Cr)</span>
+<strong>PHY 1131</strong> — Physics <span>(Theory · 3.00 Cr)</span>
 </a>
-
 <a class="skill course-pill" href="L-1_T-I/PHY-1132/" target="_blank" rel="noopener noreferrer">
-<strong>PHY 1132</strong> — Physics Sessional <span>(0.75 Cr)</span>
+<strong>PHY 1132</strong> — Physics Sessional <span>(Sessional · 0.75 Cr)</span>
 </a>
-
 </div>
-</div>
+</details>
 
 <!-- 2. L-1 T-II -->
-<div class="card skill-group">
-<h3>2. L-1 T-II</h3>
-<div class="skill-list">
-<span class="skill">Coming Soon</span>
+<details class="card term-card">
+<summary class="term-summary">
+<span class="term-title">📁 2. L-1 T-II</span>
+<span class="term-count">Coming Soon ▾</span>
+</summary>
+<div class="skill-list term-courses">
+<span class="skill">Course details will be added here.</span>
 </div>
-</div>
+</details>
 
 <!-- 3. L-2 T-I -->
-<div class="card skill-group">
-<h3>3. L-2 T-I</h3>
-<div class="skill-list">
-<span class="skill">Coming Soon</span>
+<details class="card term-card">
+<summary class="term-summary">
+<span class="term-title">📁 3. L-2 T-I</span>
+<span class="term-count">Coming Soon ▾</span>
+</summary>
+<div class="skill-list term-courses">
+<span class="skill">Course details will be added here.</span>
 </div>
-</div>
+</details>
 
 <!-- 4. L-2 T-II -->
-<div class="card skill-group">
-<h3>4. L-2 T-II</h3>
-<div class="skill-list">
-<span class="skill">Coming Soon</span>
+<details class="card term-card">
+<summary class="term-summary">
+<span class="term-title">📁 4. L-2 T-II</span>
+<span class="term-count">Coming Soon ▾</span>
+</summary>
+<div class="skill-list term-courses">
+<span class="skill">Course details will be added here.</span>
 </div>
-</div>
+</details>
 
 <!-- 5. L-3 T-I -->
-<div class="card skill-group">
-<h3>5. L-3 T-I</h3>
-<div class="skill-list">
-<span class="skill">Coming Soon</span>
+<details class="card term-card">
+<summary class="term-summary">
+<span class="term-title">📁 5. L-3 T-I</span>
+<span class="term-count">Coming Soon ▾</span>
+</summary>
+<div class="skill-list term-courses">
+<span class="skill">Course details will be added here.</span>
 </div>
-</div>
+</details>
 
 <!-- 6. L-3 T-II -->
-<div class="card skill-group">
-<h3>6. L-3 T-II</h3>
-<div class="skill-list">
-<span class="skill">Coming Soon</span>
+<details class="card term-card">
+<summary class="term-summary">
+<span class="term-title">📁 6. L-3 T-II</span>
+<span class="term-count">Coming Soon ▾</span>
+</summary>
+<div class="skill-list term-courses">
+<span class="skill">Course details will be added here.</span>
 </div>
-</div>
+</details>
 
 <!-- 7. L-4 T-I -->
-<div class="card skill-group">
-<h3>7. L-4 T-I</h3>
-<div class="skill-list">
-<span class="skill">Coming Soon</span>
+<details class="card term-card">
+<summary class="term-summary">
+<span class="term-title">📁 7. L-4 T-I</span>
+<span class="term-count">Coming Soon ▾</span>
+</summary>
+<div class="skill-list term-courses">
+<span class="skill">Course details will be added here.</span>
 </div>
-</div>
+</details>
 
 <!-- 8. L-4 T-II -->
-<div class="card skill-group">
-<h3>8. L-4 T-II</h3>
-<div class="skill-list">
-<span class="skill">Coming Soon</span>
+<details class="card term-card">
+<summary class="term-summary">
+<span class="term-title">📁 8. L-4 T-II</span>
+<span class="term-count">Coming Soon ▾</span>
+</summary>
+<div class="skill-list term-courses">
+<span class="skill">Course details will be added here.</span>
 </div>
-</div>
+</details>
 
 </div>
 
